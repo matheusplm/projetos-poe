@@ -1,4 +1,8 @@
+[⬅️ Voltar para Projetos POE](../README.md)
+
 # 🃏 Poe Ninja Card Weight
+
+[🚀 Instalação](#-instalação) · [🗂️ Arquivos](#️-arquivos) · [🔄 Liga nova](#-atualizando-para-uma-liga-nova) · [📚 Fonte](#-fonte-dos-pesos) · [📝 Versões](#-versões) · [⬇️ Baixar](https://github.com/matheusplm/projetos-poe/releases?q=poe-ninja-card-weight)
 
 Extensão para Chrome que adiciona a coluna **Weight (3.30)** na tabela de divination cards do [poe.ninja](https://poe.ninja/economy).
 
