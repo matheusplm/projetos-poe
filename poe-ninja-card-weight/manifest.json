@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Colapso - Poe ninja card weight",
+  "version": "1.2.0",
+  "description": "Adiciona coluna de peso (3.30) nas divination cards do poe.ninja",
+  "content_scripts": [
+    {
+      "matches": ["https://poe.ninja/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["weights.json"],
+      "matches": ["https://poe.ninja/*"]
+    }
+  ]
+}
